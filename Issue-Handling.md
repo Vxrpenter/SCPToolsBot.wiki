@@ -6,7 +6,7 @@ This means that no banId could be found meaning that the user isn't banned
 
 ---
 
-**Got error: _"Unbanning of <ID> ID failed, does it exist? (<HTTP-Code)"_**
+**Got error: _"Unbanning of <ID> ID failed, does it exist? (<HTTP-Code>)"_**
 
 This means that the unban process failed because the user is not banned/the ban id is invalid and does not exist
 
