@@ -1,5 +1,12 @@
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/3b20cae2-f93f-4ab3-89e1-aeb1ad752931" height="240" width="200" alt="ScpToolsBot" title="ScpToolsBot"/>
+  <img src="https://github.com/user-attachments/assets/3b20cae2-f93f-4ab3-89e1-aeb1ad752931" height="240" width="200" alt="ScpToolsBot" title="ScpToolsBot"/>&nbsp;
+
+  <a href="https://github.com/Vxrpenter/SCPToolsBot/releases"><img src="https://img.shields.io/github/v/release/Vxrpenter/SCPToolsBot?include_prereleases&sort=date&display_name=tag&style=for-the-badge&label=LATEST%20RELEASE&color=%23c9631f"/></a>&nbsp;
+  ![GitHub Downloads (all assets, all releases)](https://img.shields.io/github/downloads/vxrpenter/ScpToolsBot/total?style=for-the-badge&color=%23c9631f)&nbsp;
+
+  | Languages                                                                                                                                                                                                                                                                                    | Api's                                                                                                                                                                                                                                                                                                 |
+  |----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+  | <img src="https://github.com/devicons/devicon/blob/master/icons/java/java-original.svg" title="Java" alt="Java" width="40" height="40"/>&nbsp;<img src="https://github.com/devicons/devicon/blob/master/icons/yaml/yaml-original.svg" title="yaml" alt="yaml" width="40" height="40"/>&nbsp; | <img src="https://raw.githubusercontent.com/discord-jda/JDA/refs/heads/assets/assets/readme/logo.png" title="jda" alt="jda" width="40" height="40"/>&nbsp;<img src="https://www.apache.org/foundation/press/kit/feather.png" title="apachecommons" alt="apachecommons" width="40" height="40"/>&nbsp; |
 </div>
 
 ## [Installation Guide](https://github.com/Vxrpenter/SCPToolsBot/wiki/Installation)
