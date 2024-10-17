@@ -1,4 +1,4 @@
-[Overview](https://github.com/Vxrpenter/SCPToolsBot/wiki)
+# [Overview](https://github.com/Vxrpenter/SCPToolsBot/wiki)
 
 [Installation](https://github.com/Vxrpenter/SCPToolsBot/wiki/Installation)
 
