@@ -29,15 +29,15 @@ This means that the request was unauthorized which could mean that there is a pr
 
 ---
 
-**HTTP Error Code "_404_"**
-
-This is the error code for **Not Found** meaning that for example, your instance could not be found/it does simply not exist
-
----
-
 **HTTP Error Code "_403_"** 
 
 Means almost the same as 401 so try the same solution for the problem
+
+---
+
+**HTTP Error Code "_404_"**
+
+This is the error code for **Not Found** meaning that for example, your instance could not be found/it does simply not exist
 
 ---
 
