@@ -19,7 +19,7 @@
 - How to configure certain features
 - What limits do certain features have
 
-## Config Options
+## Configuration
 - What do the config options do
 - What not to enter
 
