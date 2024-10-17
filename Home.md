@@ -2,8 +2,6 @@
   <img src="https://github.com/user-attachments/assets/3b20cae2-f93f-4ab3-89e1-aeb1ad752931" height="240" width="200" alt="ScpToolsBot" title="ScpToolsBot"/>
 </div>
 
-# Topics of this wiki
-
 ## Full Installation Guide
 - Expanded installtion guide for Windows and Linux
 - Installation errors that can occur
