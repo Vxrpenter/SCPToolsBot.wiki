@@ -39,7 +39,7 @@ These are features that were not implemented yet
 ---
 Ability of staff members to be away for a certain time
 
-[Aplications](https://github.com/users/Vxrpenter/projects/5/views/1?pane=issue&itemId=83768793)
+[Applications](https://github.com/users/Vxrpenter/projects/5/views/1?pane=issue&itemId=83768793)
 ---
 Feature for easier recrutement of staff members using a ticket based application system that makes the process easy and responsive
 
