@@ -17,7 +17,7 @@
 - How to configure certain features
 - What limits do certain features have
 
-## [Configuration](https://github.com/Vxrpenter/SCPToolsBot/wiki/Installation)
+## [Configuration](https://github.com/Vxrpenter/SCPToolsBot/wiki/Configuration)
 - What do the config options do
 - What not to enter
 
