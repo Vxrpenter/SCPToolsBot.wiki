@@ -17,7 +17,6 @@
 - What do certain errors mean
 - How to fix my problem
 - How to report a bug
-- How to read basic stacktraces
 
 ## [Feature Overview](https://github.com/Vxrpenter/SCPToolsBot/wiki/Feature-Overview)
 - What has this bot to offer
