@@ -2,25 +2,25 @@
   <img src="https://github.com/user-attachments/assets/3b20cae2-f93f-4ab3-89e1-aeb1ad752931" height="240" width="200" alt="ScpToolsBot" title="ScpToolsBot"/>
 </div>
 
-## Full Installation Guide
+## [Installation Guide](https://github.com/Vxrpenter/SCPToolsBot/wiki/Installation)
 - Expanded installtion guide for Windows and Linux
 - Installation errors that can occur
 
-## Issue Handeling
+## [Issue Handeling](https://github.com/Vxrpenter/SCPToolsBot/wiki/Issue-Handling)
 - What do certain errors mean
 - How to fix my problem
 - How to report a bug
 - How to read basic stacktraces
 
-## Feature Overview
+## [Feature Overview](https://github.com/Vxrpenter/SCPToolsBot/wiki/Feature-Overview)
 - What has this bot to offer
 - How to configure certain features
 - What limits do certain features have
 
-## Configuration
+## [Configuration](https://github.com/Vxrpenter/SCPToolsBot/wiki/Installation)
 - What do the config options do
 - What not to enter
 
-## Right Translation Changing
+## [Right Translation Configuration](https://github.com/Vxrpenter/SCPToolsBot/wiki/Configuring-Translations)
 - What can I delete and what not
 - How to format
