@@ -1,4 +1,4 @@
-# Regular Expected Errors
+# `Regular Expected Errors`
 
 **Got error: _"Couldn't commence HTTP request to get banID, is the user banned?"_**
 
@@ -12,7 +12,7 @@ This means that the unban process failed because the user is not banned/the ban 
 
 ---
 
-# HTTP Error codes that can be posted
+# `HTTP Error codes that can be posted`
 These codes will be posted with errors that are connected to an HTTP request
 
 ---
