@@ -107,6 +107,44 @@ command_settings:
 
 ---
 
+# Notice of Departure
+
+```yaml
+notice_of_departure:
+  # Which channel should the form be sent to be accepted by moderators?
+  decision_channel_id: ""
+  # Which channel should the departures be sent to?
+  notice_channel_id: ""
+  # List of role's that are able to accept/dismiss/revoke notices (INPUT ID'S ONLY)
+  roles_access_notices: []
+  # ONLY CHANGE THIS IF YOU KNOW WHAT YOU'RE DOING
+  check_on_startup: true
+  # Put the following in the type: [NANOSECONDS, MICROSECONDS, MILLISECONDS, SECONDS, MINUTES, HOURS, DAYS]
+  check_type: "HOURS"
+  # The rate at that the notices are checked.
+  check_rate: 1
+```
+
+### `DECISION_CHANNEL_ID`
+> Id of the channel to send the initial accept/decline notice of departure method for staff to decide. Get the id by right-clicking the channel and copying the id
+
+### `NOTICE_CHANNEL_ID`
+> Id of the channel to send the final accepted notice messages to, sort of used to keep track of them. Get the id by right-clicking the channel and copying the id
+
+### `ROLES_ACCESS_NOTICES`
+> List of role-ids that are able to access the descision and notice tickets and interact with the buttons
+
+### `CHECK_ON_STARTUP`
+> Should the notices be check up on startup or not (does not actually do anything rn because the code just went missing, WTF)
+
+### `CHECK_TYPE`
+> TimeUnit that the `ScheduledExecutorService` utilizes. You can choose between these values [NANOSECONDS, MICROSECONDS, MILLISECONDS, SECONDS, MINUTES, HOURS, DAYS]
+
+### `CHECK_RATE`
+> The rate at that the notices are checked, this is basically the number thats applied to the type you slected above and you should keep this in mind when using smaller TimeUnits and not adjusting this correctly may lead to problems later on. For example heavy performance issues caused from too many actions accuring
+
+---
+
 # Cedmod
 
 ```yaml
