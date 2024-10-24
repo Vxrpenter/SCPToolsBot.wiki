@@ -3,7 +3,7 @@ There are some things you have to keep in mind when changing the translations
 - `MARKEDOWN` You can use discords markedown options while configuring, keep it in mind
 - `SPECIAL TEXT` Everything that is surrounded like this `%object%` mustn't be changed because these are placeholders that stand for values that the bot later replaces with for example, `steamIds`, `usernames` or even `dates`
 
-## Full translation as of `v.0.1.0`
+## Full translation as of `v.0.2.1`
 ```yaml
 # You can use any form of discord formatting in these translations
 # \n will apply a linebreak
