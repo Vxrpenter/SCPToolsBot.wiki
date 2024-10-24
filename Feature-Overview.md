@@ -32,12 +32,47 @@ As stated above this support system also has a build in unban system. Users can 
 
 ![image](https://github.com/user-attachments/assets/6b3a71c1-b596-4f45-9492-d4b9b89e9e88)
 
+## Notice of Deaparture
+Ability for staff to specify a time that they want to take off and then get notied when this time runs out. Higher staff must also accept these requests for them to move on
+
+To use the notice of departure feature paste the template using `/template notice_of_departure` into a desired channel. You are done, now you just have to configure it in the `config.yml` and change the translation to your desired style
+
+---
+
+### Executing Descision
+When filing a notice it will be sent to a descision channel defined in the `config.yml`
+
+![image](https://github.com/user-attachments/assets/a7a93678-f244-45fa-9ebe-2298fdf4a8b6)
+
+### `ACCEPTING` 
+> This will pop open a modal to give a reason to accepting the notice. After that the message will get deleted and a notification message will be sent to the user that filed the notice. There will also be a new message sent to another channel that is meant to keep track of all notices that have been filed. In addition to all of this, the data will also be added to the `Sqlite` database
+
+![image](https://github.com/user-attachments/assets/05a91bd0-b064-4544-bb00-f97eb0f67344)
+
+## `DISMISSING`
+> This will pop open a modal to give reason to dismissing the notice. The message will get deleted after submitting it and the user gets notification containing the reason to why their notice was dismissed.
+
+![image](https://github.com/user-attachments/assets/2c34da92-5c51-48f0-b231-403b10b4745b)
+
+### Automatic Detection
+Now that a notice of departure has been filed and accepted the question is how to keep track of it. So on bot startup a `SingleThreadScheduledExecutor` is spun up, executing a runnable that checks which notices have expired to take actions corresponding to it every hour `by default`. The message that keeps track of the notice will get replaced and a special console message will apear announcing the changes.
+
+![Screenshot 2024-10-24 022021](https://github.com/user-attachments/assets/25ef2982-2aff-4f23-a622-90b440f7cf22)
+
+### `CONSOLE MESSAGE`
+![Screenshot 2024-10-24 031044](https://github.com/user-attachments/assets/4a4e49b7-11d9-46c5-8080-2e94a1a46551)
+
+
+> [!TIP]
+> You can change the rate and `TimeUnit` in the `config.yml`. You can even go down to nanoseconds although not recommended
+
+### Revoking
+Lastely you can revoke the notice of departure ending it early and deleting all contence from the `Sqlite` database.
+
+![image](https://github.com/user-attachments/assets/c220ddea-1919-4655-83fb-bcf51f6deb7b)
+
 # Coming Soon
 These are features that were not implemented yet
-
-[Notice of Deaparture](https://github.com/users/Vxrpenter/projects/5/views/1?pane=issue&itemId=83348077)
----
-Ability of staff members to be away for a certain time
 
 [Applications](https://github.com/users/Vxrpenter/projects/5/views/1?pane=issue&itemId=83768793)
 ---
