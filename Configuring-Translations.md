@@ -6,6 +6,9 @@ There are some things you have to keep in mind when changing the translations
 ## Full translation as of `v.0.1.0`
 ```yaml
 # You can use any form of discord formatting in these translations
+# \n will apply a linebreak
+# Everything surrounded like this: %value% will be replaced
+# The bot will load the translations in memory on startup. To apply changes, restart the bot
 
 #
 # Support
@@ -71,7 +74,7 @@ support:
 
   ticket_unban_title: "%name%"
   ticket_unban_body: "
-                        Unban Request is getting reviewed. A response from our moderation team may take a bit\n
+                        Unban Request is getting reviewed.\n
                         
                         __**Steam ID:**__\n
                         ||%steamID%||\n
@@ -121,4 +124,88 @@ notice_of_departure:
                         Every timespan over 1 year will not be accepted and will be asked to leave the team
                         "
 
+  modal_title: "File Notice of Departure"
+  modal_first_title: "Away time?"
+  modal_first_placeholder: "How long will you be away **[dd.MM.yyyy]**"
+  modal_second_title: "Explanation"
+  modal_second_placeholder: "Why are you going to be away [exclude details]"
+
+  ticket_title: "Notice of departure - #%number%"
+  # If you remove the ```ansi ``` then the color rendering will be messed up, so be careful
+  ticket_body: " 
+                        ```If accepted this user and the date will be added to the database and you will be notified when it runs out```\n
+                        __**Timespan**__\n
+                        ```ansi\n
+                        %current_day%.%current_month%.%current_year% till %day%.%month%.%year%
+                        ```
+                        
+                        __**Reason:**__\n
+                        ```%reason%```
+                        "
+  ticket_footer: "Created on the %date% at %time%h"
+  ticket_created: "Your notice will be reviewed real soon"
+
+  ticket_accepted: "
+                        Your notice of departure was accepted. You may now take your time off without any consequences. \n
+                        
+                        __**Acceptance Timeframe:**__\n
+                        ```%timeframe%```
+                        
+                        __**Acceptance Reason:**__\n
+                        ```%reason%```
+                        "
+  ticket_dismissed: "
+                         Your notice of departure was dismissed. You are not allowed to take time off.
+                         If you still need to, please talk with a higher staff member about leaving the team\n
+                        
+                        __**Dismiss Reason:**__\n
+                        ```%reason%```
+                        "
+  ticket_message_sent: "Your answer was sent and actions corresponding to it have been taken"
+
+  notice_title: "Notice of Departure - %user%"
+  notice_body: "
+                        This Notice of Departure can always be revoked by pressing the button down below.
+                        This will also be periodically checked if still valid or not\n
+                        
+                        __**Accepted by:**__\n
+                        %user%\n
+                        
+                        __**Acceptance Reason:**__\n
+                        ```%timeframe%```
+                        
+                        __**Acceptance Reason:**__\n
+                        ```%reason%```
+                        "
+  notice_footer: "Created on the %date% at %time%h"
+
+  notice_ended: "
+                        Your Notice of Departure has ended and all your benefits going with it have been revoked \n
+                        
+                        __**Timeframe:**__\n
+                        ```%timeframe%```
+                        "
+  notice_revoked: "
+                        Your Notice of Departure has been revoked and all benefits going with at do not apply anymore \n
+                        
+                        __**Timeframe:**__\n
+                        ```%timeframe%```
+                        "
+  notice_ended_replace: "
+                        ```ansi
+                        
+                        &reset&&teal&&bold&&underline&Original Data&reset&
+                        
+                        Original issuer: &gold&&bold&%user%&reset&
+                        
+                        Original Message Type: &gold&&bold&Notice of Departure&reset&
+                        
+                        
+                        &teal&&bold&&underline&Change Data&reset&
+                        
+                        Dealt with on: &gold&&bold&%date%&reset&
+                        
+                        Dealt with by: &gold&&bold&%actionTaker%
+                        ```
+                        "
 ```
