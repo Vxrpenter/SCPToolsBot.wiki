@@ -3,6 +3,22 @@ There are some things you have to keep in mind when changing the translations
 - `MARKEDOWN` You can use discords markedown options while configuring, keep it in mind
 - `SPECIAL TEXT` Everything that is surrounded like this `%object%` mustn't be changed because these are placeholders that stand for values that the bot later replaces with for example, `steamIds`, `usernames` or even `dates`
 
+## ColorCodes
+These are all usable formatting codes and their effect
+| Colorcode | Outcome |
+| ------------ | ------- |
+| `&dark_gray&`|![image](https://github.com/user-attachments/assets/a2855c6c-9c48-4e90-a0cb-e4c25053ba9f) |
+| `&red&`|![image](https://github.com/user-attachments/assets/444c69c6-daf6-41d9-9024-711a29413e41) |
+| `&green&`|![image](https://github.com/user-attachments/assets/f4028e39-7e47-4658-a37f-d9c51f7a85dc) |
+| `&gold&`|![image](https://github.com/user-attachments/assets/e1266f72-1347-461c-9c92-90337ae83174) |
+| `&light_blue&`|![image](https://github.com/user-attachments/assets/0d85d154-1086-427e-87d0-b2032ae72aae) |
+| `&pink&`|![image](https://github.com/user-attachments/assets/615f23d5-d204-4fe1-a316-73298c5a2d97) |
+| `&teal&`|![image](https://github.com/user-attachments/assets/ed859ee6-f408-4c54-a8e6-8b65cdf60e0a) |
+| `&white&`|![image](https://github.com/user-attachments/assets/8776daa0-d92f-4d6b-893a-a448897f1e33) |
+| `&bold&`|![image](https://github.com/user-attachments/assets/9dbaff2f-9c7a-4de0-b7dc-d4aaed177104) |
+| `&reset&`|![image](https://github.com/user-attachments/assets/8e679cab-7ca1-4626-870b-92c8f32c373b) |
+| `&underline&`|![Screenshot 2024-10-24 114440](https://github.com/user-attachments/assets/b1967bfc-ddbc-454f-9eec-f569e3bc0ad4) |
+
 ## Full translation as of `v.0.2.1`
 ```yaml
 # You can use any form of discord formatting in these translations
