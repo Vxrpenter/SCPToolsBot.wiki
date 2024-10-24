@@ -49,7 +49,7 @@ When filing a notice it will be sent to a descision channel defined in the `conf
 
 ![image](https://github.com/user-attachments/assets/05a91bd0-b064-4544-bb00-f97eb0f67344)
 
-## `DISMISSING`
+### `DISMISSING`
 > This will pop open a modal to give reason to dismissing the notice. The message will get deleted after submitting it and the user gets notification containing the reason to why their notice was dismissed.
 
 ![image](https://github.com/user-attachments/assets/2c34da92-5c51-48f0-b231-403b10b4745b)
