@@ -19,7 +19,7 @@ These are all usable formatting codes and their effect
 | `&reset&`|![image](https://github.com/user-attachments/assets/8e679cab-7ca1-4626-870b-92c8f32c373b) |
 | `&underline&`|![Screenshot 2024-10-24 114440](https://github.com/user-attachments/assets/b1967bfc-ddbc-454f-9eec-f569e3bc0ad4) |
 
-## Full translation as of `v.0.2.1`
+## Full translation as of `v.0.2.6`
 ```yaml
 # You can use any form of discord formatting in these translations
 # \n will apply a linebreak
