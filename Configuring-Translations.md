@@ -142,7 +142,7 @@ notice_of_departure:
 
   modal_title: "File Notice of Departure"
   modal_first_title: "Away time?"
-  modal_first_placeholder: "How long will you be away **[dd.MM.yyyy]**"
+  modal_first_placeholder: "How long will you be away [dd.MM.yyyy]"
   modal_second_title: "Explanation"
   modal_second_placeholder: "Why are you going to be away [exclude details]"
 
@@ -202,11 +202,16 @@ notice_of_departure:
                         ```%timeframe%```
                         "
   notice_revoked: "
-                        Your Notice of Departure has been revoked and all benefits going with at do not apply anymore \n
+                        Your Notice of Departure has been revoked and all benefits going with that do not apply anymore \n
                         
                         __**Timeframe:**__\n
                         ```%timeframe%```
+                        
+                        __**Acceptance Reason:**__\n
+                        ```%reason%```
                         "
+  notice_revoked_message: "The notice was correctly revoked"
+
   notice_ended_replace: "
                         ```ansi
                         
@@ -224,4 +229,26 @@ notice_of_departure:
                         Dealt with by: &gold&&bold&%actionTaker%
                         ```
                         "
+
+  notice_deleted_ended_replace_message: "The notice was deleted"
+
+# You can't use color codes for the following button translations
+buttons:
+  paste_rules: "Paste Rules"
+  update_rules: "Update Rules"
+
+  create_new_support_ticket: "Create Support Ticket"
+  close_support_ticket: "Close Ticket"
+  claim_support_ticket: "Claim Ticket"
+  settings_support_ticket: "Settings"
+
+  create_new_unban_ticket: "File Unban Request"
+  accept_unban_ticket: "Accept Ticket"
+  dismiss_unban_ticket: "Dismiss Ticket"
+  settings_unban_ticket: "Settings"
+
+  accept_notice_of_departure_ticket: "Accept Ticket"
+  dismiss_notice_of_departure_ticket: "Dismiss Ticket"
+  revoke_notice_of_departure: "Revoke Notice of Departure"
+  delete_notice_of_departure: "Delete Processed Notice of Departure"
 ```
