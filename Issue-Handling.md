@@ -23,25 +23,25 @@ These codes will be posted with errors that are connected to an HTTP request
 
 ---
 
-**HTTP Error Code "_400_"** 
+**HTTP Error Code _`"400"`_** 
 
 Bad Request meaning that the server will not process the request because it is considered to be containing a client error. This code should never appear in normal use so please create an issue if it does
 
 ---
 
-**HTTP Error Code "_401_"** 
+**HTTP Error Code _`"400"`_** 
 
 This means that the request was unauthorized which could mean that there is a problem with your cedmod api key. Check it, if it still exists or if you entered it incorrectly
 
 ---
 
-**HTTP Error Code "_403_"** 
+**HTTP Error Code _`"403"`_** 
 
 Means almost the same as 401 so try the same solution for the problem
 
 ---
 
-**HTTP Error Code "_404_"**
+**HTTP Error Code _`"404"`_**
 
 This is the error code for **Not Found** meaning that for example, your instance could not be found/it does simply not exist
 
