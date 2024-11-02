@@ -147,6 +147,9 @@ notice_of_departure:
 
 # Cedmod
 
+> [!CAUTION]
+> Api features can only be enabled when requested specificaly and are not on by default (I can't change any of that so if you want to use them you have to request it to be enabled for your instance)
+
 ```yaml
 cedmod:
   # Should Cedmod integration features be established or deactivated?
