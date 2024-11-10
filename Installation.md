@@ -10,7 +10,7 @@
 ## Linux Installation
 For a detailed jdk installation guide on linux distros, please follow this guide here [here](https://docs.oracle.com/en/java/javase/23/install/installation-jdk-linux-platforms.html#GUID-737A84E4-2EFF-4D38-8E60-3E29D1B884B8)
 
-1. Install latest release `wget https://github.com/Vxrpenter/SCPToolsBot/releases/download/v.0.1.0/SCP_Tools-0.1.0-UNSTABLE-all.jar`
+1. Install latest release `wget <link to latest version>`
 2. Check if jdk is installed `java --version`
 
 **Run Bot with Screen - `screen java -jar <file>`**
