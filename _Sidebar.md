@@ -39,6 +39,8 @@
    - [Revoking](https://github.com/Vxrpenter/SCPToolsBot/wiki/Feature-Overview#revoking)
 - [Coming Soon](https://github.com/Vxrpenter/SCPToolsBot/wiki/Feature-Overview#coming-soon)
 
+---
+
 ### [Configuration](https://github.com/Vxrpenter/SCPToolsBot/wiki/Configuration)
 - [Startup Options](https://github.com/Vxrpenter/SCPToolsBot/wiki/Configuration#startup-options)
 - [Activity Configuration](https://github.com/Vxrpenter/SCPToolsBot/wiki/Configuration#activity-configuration)
@@ -48,6 +50,8 @@
 - [Support Settings](https://github.com/Vxrpenter/SCPToolsBot/wiki/Configuration#support-settings)
 - [Notice of Departure](https://github.com/Vxrpenter/SCPToolsBot/wiki/Configuration#notice-of-departure)
 - [Cedmod](https://github.com/Vxrpenter/SCPToolsBot/wiki/Configuration#cedmod)
+
+---
 
 ### [Translation Configuration](https://github.com/Vxrpenter/SCPToolsBot/wiki/Configuring-Translations)
 - [How to alter the translations](https://github.com/Vxrpenter/SCPToolsBot/wiki/Configuring-Translations#how-to-alter-the-translations)
