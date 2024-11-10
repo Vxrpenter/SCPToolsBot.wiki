@@ -29,7 +29,7 @@
 
 > Bad Request meaning that the server will not process the request because it is considered to be containing a client error. This code should never appear in normal use so please create an issue if it does
 
-<h4>HTTP Error Code "400"</h4>
+<h4>HTTP Error Code "401"</h4>
 
 > This means that the request was unauthorized which could mean that there is a problem with your cedmod api key. Check it, if it still exists or if you entered it incorrectly
 
