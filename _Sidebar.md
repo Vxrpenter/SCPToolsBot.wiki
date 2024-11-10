@@ -1,4 +1,8 @@
-# [Overview](https://github.com/Vxrpenter/SCPToolsBot/wiki)
+<div align="center">
+
+   # [Overview](https://github.com/Vxrpenter/SCPToolsBot/wiki)
+
+</div>
 
 ### [Installation](https://github.com/Vxrpenter/SCPToolsBot/wiki/Installation)
 - [Windows Installation](https://github.com/Vxrpenter/SCPToolsBot/wiki/Installation#windows-installation)
