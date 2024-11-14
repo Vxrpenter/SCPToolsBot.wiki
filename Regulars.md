@@ -1,4 +1,4 @@
-# Basic hierarchy
+# Basic Hierarchy
 There is one `regulars` folder that contains all regular groups. Groups are stored in individual folders that can have any name you want to give them. In these folders there need to be one `manifest.json` and a `config.json`. The config contains the role information with playtime requirements and the manifest the name of the group and if there is a specific group role that should be applied. 
 
 ![grafik](https://github.com/user-attachments/assets/9a77c538-34cc-4b40-a400-815a4ab624da)
