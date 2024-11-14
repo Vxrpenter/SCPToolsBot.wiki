@@ -27,3 +27,7 @@
 ## [Right Translation Configuration](https://github.com/Vxrpenter/SCPToolsBot/wiki/Configuring-Translations)
 - What can I delete and what not
 - How to format
+
+## [Regulars Configurations](https://github.com/Vxrpenter/SCPToolsBot/wiki/Regulars)
+- Help with configuration
+- Basic hierarchy explanation
