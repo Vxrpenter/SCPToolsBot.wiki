@@ -26,13 +26,23 @@ These are all usable formatting codes and their effect, they can only be used wh
 | `&bold&`|![image](https://github.com/user-attachments/assets/9dbaff2f-9c7a-4de0-b7dc-d4aaed177104) |
 | `&reset&`|![image](https://github.com/user-attachments/assets/8e679cab-7ca1-4626-870b-92c8f32c373b) |
 | `&underline&`|![Screenshot 2024-10-24 114440](https://github.com/user-attachments/assets/b1967bfc-ddbc-454f-9eec-f569e3bc0ad4) |
+| `&filler&` | Fills up a full embed line |
+| `&filler<count>&` | Replace count with a number of characters to be written out |
 
-## Full translation as of `v.0.2.6`
+## Full translation as of `v.0.3.0`
 ```yaml
 # You can use any form of discord formatting in these translations
+#
 # \n will apply a linebreak
+#
 # Everything surrounded like this: %value% will be replaced
+#
 # The bot will load the translations in memory on startup. To apply changes, restart the bot
+#
+# Find color codes and how to use them here https://github.com/Vxrpenter/SCPToolsBot/wiki/Configuring-Translations
+#
+# Use &filler& to fill one embed line, use &filler<count>& to specify character amount
+#
 
 #
 # Support
@@ -136,6 +146,9 @@ support:
                         "
   ticket_unban_message_sent: "Your answer was sent and actions corresponding to it have been taken"
 
+#
+# Notice of Departure
+#
 notice_of_departure:
   first_title: "Notice of Departure for Discord and Secret Lab"
   first_body: "
@@ -240,6 +253,205 @@ notice_of_departure:
 
   notice_deleted_ended_replace_message: "The notice was deleted"
 
+#
+# Regulars
+#
+regulars:
+  first_title: "Activate Regular Syncing"
+  first_body: "
+                        This feature allows you to sync your server playtime with the server and to give you roles for reaching certain timeframes
+                        "
+  group_template: "   
+                        # %group%\n
+                        Description: %description%\n
+                        
+                        Custom Role: %group_role%\n
+                        &filler&
+                        %roles%
+                        "
+  role_template: "   
+                        Role: %role%\n
+                        Description: %description%\n
+                        TimeFrame: %timeframe%\n
+                        
+                        "
+  second_title: "Personal Regular Settings"
+  second_body: "   
+                        These are your personal regular settings. Only you are able to see this message and to change the settings\n
+                        &filler&
+                        
+                        Group: **%group%**\n
+                        
+                        Role: **%role%**\n
+                        
+                        Time: **%time%**
+                        "
+
+  data_modal_title: "Enter SteamId and Steam Username"
+  data_modal_first_title: "SteamId"
+  data_modal_first_placeholder: "What is your steamId?"
+  data_modal_second_title: "Steam Username"
+  data_modal_second_placeholder: "What is your username?"
+
+  sync_group_select_message: "Please choose group to continue."
+  sync_select_message: "Regulars are now automatically synced with your account"
+  sync_deactivated: "Deactivated regular syncing"
+  sync_reactivated: "Reactivated regular syncing"
+  sync_remove_confirm_message: "Do you really want to remove syncing and all data with it?"
+  sync_removed_message: "Removed you from the regulars database."
+
+#
+# Logging
+#
+logging:
+  single_message_log_template: "
+                        %action%\n
+                        
+                        **Message**\n
+                        ```ansi
+                        
+                        %message%
+                        ```
+                        "
+  create_log_template: "
+                        %action%\n
+                        "
+  close_log_template: "
+                        %action%\n
+                        "
+  database_log_template: "
+                        **SQL Statement**\n
+                        ```sql
+                        
+                        %statement%
+                        ```
+                        
+                        **Output data**\n
+                        ```ansi
+                        
+                        %output%
+                        ```
+                        "
+
+  support_message_logging_action: "
+                        ✏️ Send message in channel %channel% by user %user%\n
+                        &filler&
+                        Ticket Type - **%type%**\n
+                        Ticket Id - **%id%**\n
+                        Creator - **%creator%**\n
+                        Handler - **%handler%**\n
+                        
+                        *Ticket created - **%date%***
+                        "
+  support_ticket_create_logging_action: "
+                        ✅ Ticket with id: **%id%** created %channel% by user %user%\n
+                        &filler&
+                        Ticket Type - **%type%**\n
+                        Ticket Id - **%id%**\n
+                        Creator - **%creator%**\n
+                        Handler - **%handler%**\n
+                        
+                        *Ticket created - **%date%***
+                        "
+  support_ticket_close_logging_action: "
+                        ❌ Ticket with id: **%id%** closed by user %user%\n
+                        &filler&
+                        Ticket Type - **%type%**\n
+                        Ticket Id - **%id%**\n
+                        Creator - **%creator%**\n
+                        Handler - **%handler%**\n
+                        
+                        State before closed - **%state%**\n
+                        
+                        *Ticket created - **%date%***
+                        "
+  notice_of_departure_create_logging_action: "
+                        ✅ Notice of Departure with id: **%id%** created %message% by user %user%\n
+                        &filler&
+                        Ticket Id - **%id%**\n
+                        Creator - **%creator%**\n
+                        Expiration Date - **%expiration%**\n
+
+                        *Ticket created - **%date%***\n
+                        
+                        **Reason**\n
+                        ```ansi
+                        
+                        %reason%
+                        ```
+                        "
+  notice_of_departure_dismiss_logging_action: "
+                          ❌ Notice of Departure with id: **%id%** dismissed by %user%\n
+                          &filler&
+                          Ticket Id - **%id%**\n
+                          Creator - **%creator%**\n
+                          Handler - **%handler%**\n
+                          Expiration Date - **%expiration%**\n
+
+                          *Ticket created - **%date%***\n
+
+                          **Reason**\n
+                          ```ansi
+
+                          %reason%
+                          ```
+                          "
+  notice_of_departure_close_logging_action: "
+                        ❌ Notice of Departure with id: **%id%** revoked by %user%\n
+                        &filler&
+                        Ticket Id - **%id%**\n
+                        Creator - **%creator%**\n
+                        Handler - **%handler%**\n
+                        Expiration Date - **%expiration%**\n
+                        
+                        *Ticket created - **%date%***\n
+                        
+                        **Reason**\n
+                        ```ansi
+                        
+                        %reason%
+                        ```
+                        "
+
+#
+# Status Bars
+#
+status_bars:
+  ticket_status: "
+                        ```ansi\n
+                        &filler<37>& Ticket Status: %status%&filler<37>&
+                        &filler<20>& Handler: %handler% | Creator: %creator%
+                        ```
+                        "
+  notice_of_departure_accepted: "
+                        ```ansi\n
+                        &filler<37>& Ticket Answer: &red&Dismissed&reset&&filler<29>&
+                        &filler<25>& Creator: &gold&You&reset& | Handler: %handler%
+                        ```
+                        "
+  notice_of_departure_dismissed: "
+                          ```ansi\n
+                          &filler<37>& Ticket Answer: &green&Accepted&reset&&filler<27>&
+                          &filler<27>& Creator: &gold&You&reset& | Handler: %handler%
+                          ```
+                          "
+  notice_of_departure_ended: "
+                              ```ansi\n
+                              &filler<27>& Notice of Departure: &red&Ended&reset&&filler<29>&
+                              &filler<27>& Creator: &gold&You&reset& | Handler: %handler%
+                              ```
+                              "
+  notice_of_departure_revoked: "
+                            ```ansi\n
+                            &filler<27>& Notice of Departure: &red&Revoked&reset&&filler<27>&
+                            &filler<27>& Creator: &gold&You&reset& | Handler: %handler%
+                            ```
+                            "
+
+#
+# Buttons
+#
+
 # You can't use color codes for the following button translations
 buttons:
   paste_rules: "Paste Rules"
@@ -255,8 +467,15 @@ buttons:
   dismiss_unban_ticket: "Dismiss Ticket"
   settings_unban_ticket: "Settings"
 
+  file_notice_of_departure: "File Notice of Departure"
   accept_notice_of_departure_ticket: "Accept Ticket"
   dismiss_notice_of_departure_ticket: "Dismiss Ticket"
   revoke_notice_of_departure: "Revoke Notice of Departure"
   delete_notice_of_departure: "Delete Processed Notice of Departure"
+
+  open_regular_menu: "Open Settings"
+  sync_regulars: "Sync Regulars"
+  deactivate_sync_regulars: "Deactivate Sync"
+  reactivate_sync_regulars: "Reactivate Sync"
+  remove_sync_regulars: "Remove Sync"
 ```
