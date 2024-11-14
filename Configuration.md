@@ -167,6 +167,29 @@ command_settings:
 
 ---
 
+# Regulars
+
+```yaml
+regulars:
+  # Should example configuration be created (deactivate if you want to delete the example config)
+  create_example_configuration: true
+  # Should the bot only load from specified folder within the /regulars/ folder?
+  only_load_certain_folder: false
+  # Specify which folders should be specified if the option above is active
+  only_load_folders: []
+```
+
+### `CREATE_EXAMPLE_CONFIGURATION`
+> this just specifies if you want to create an example config file. You can deactivate this after you understand how the formatting works
+
+### `ONLY_LOAD_CERTAIN_FOLDERS`
+> when you have many regulars saved in the folder, but only right now want to use some specific ones you can activate this
+
+### `ONLY_LOAD_FOLDERS`
+> only takes effect if `only_load_folders` is active. Specifies the folders that should be loaded
+
+---
+
 # Notice of Departure
 
 ```yaml
