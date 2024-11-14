@@ -1,7 +1,7 @@
 ## Windows Installation
 
 1. Download the `.jar` file from the latest **STABLE** release
-2. Install `JDK-17` or higher from [Oracles Offical Website](https://www.oracle.com/java/technologies/downloads/#jdk23-windows) and run through the installer
+2. Install `JDK-23` or higher from [Oracles Offical Website](https://www.oracle.com/java/technologies/downloads/#jdk23-windows) and run through the installer
 > Check if the installation was succesfull by opening the cmd and typing `java --version`
 3. Run the jar using
 ```console
