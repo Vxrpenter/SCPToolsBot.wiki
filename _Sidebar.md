@@ -47,11 +47,14 @@
 
 ### [Configuration](https://github.com/Vxrpenter/SCPToolsBot/wiki/Configuration)
 - [Startup Options](https://github.com/Vxrpenter/SCPToolsBot/wiki/Configuration#startup-options)
+- [Debugging](https://github.com/Vxrpenter/SCPToolsBot/wiki/Configuration#debugging)
+- [Database](https://github.com/Vxrpenter/SCPToolsBot/wiki/Configuration#database)
 - [Activity Configuration](https://github.com/Vxrpenter/SCPToolsBot/wiki/Configuration#activity-configuration)
 - [Rules](https://github.com/Vxrpenter/SCPToolsBot/wiki/Configuration#rules)
 - [Commands](https://github.com/Vxrpenter/SCPToolsBot/wiki/Configuration#commands)
 - [Command Settings](https://github.com/Vxrpenter/SCPToolsBot/wiki/Configuration#command-settings)
 - [Support Settings](https://github.com/Vxrpenter/SCPToolsBot/wiki/Configuration#support-settings)
+- [Regulars](https://github.com/Vxrpenter/SCPToolsBot/wiki/Configuration#regulars)
 - [Notice of Departure](https://github.com/Vxrpenter/SCPToolsBot/wiki/Configuration#notice-of-departure)
 - [Cedmod](https://github.com/Vxrpenter/SCPToolsBot/wiki/Configuration#cedmod)
 
