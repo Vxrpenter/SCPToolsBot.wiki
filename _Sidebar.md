@@ -65,3 +65,6 @@
 - [ColorCodes](https://github.com/Vxrpenter/SCPToolsBot/wiki/Configuring-Translations#colorcodes)
 
 ### [Regulars](https://github.com/Vxrpenter/SCPToolsBot/wiki/Regulars)
+- [Basic Hierarchy](https://github.com/Vxrpenter/SCPToolsBot/wiki/Regulars#basic-hierarchy)
+- [Manifest.json](https://github.com/Vxrpenter/SCPToolsBot/wiki/Regulars#manifestjson)
+- [Config.json](https://github.com/Vxrpenter/SCPToolsBot/wiki/Regulars#configjson)
