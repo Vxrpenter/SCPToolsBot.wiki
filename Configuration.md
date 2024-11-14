@@ -5,15 +5,75 @@ token: ""
 # The guild id. Get using developer mode in discord and then right-clicking on the server, then copy id
 # \__ go to Settings > Advanced > Developer Mode
 guild_id: ""
+
+# Translations
+load_translation: "en_us"
 ```
 > [!CAUTION]
-> These two values are needed for the bot startup, if they are not present, the bot will intentionally crash
+> These values are needed for the bot startup, if they are not present, the bot will intentionally crash
 
 ### `TOKEN`
 > The token can be found on discord developer portal by creating a new application and then resetting the token, copying it and pasting it inside the config file. 
 
 ### `GUILD_ID`
 > The guild id can be optianed by activating developer mode and rightclicking on server and then copying the id
+
+### `LOAD_TRANSLATION`
+> Which translation file from the folder should be loaded in? (Default `en_US`)
+
+---
+
+# Debugging
+```yaml
+
+# Should debug mode be activated?
+debug: false
+# Should additional debug info be displayed?
+advanced_debug: false
+```
+### `DEBUG`
+> Defines if debug information like database usage should be displayed in the console
+
+### `ADVANCED_DEBUG`
+> Defines if advanced debug info with small values should be written to the console
+
+---
+
+# Database
+```yaml
+database:
+  # Which predefined database set should be used, choose between [NONE, SQLITE]
+  # ** WARNING ** if you set this to none, and no other database option is given the process will crash on startup
+  use_predefined_database_sets: "SQLITE"
+  # ** WARNING ** When using custom, you may experience issues. This is a work in progress feature, so it is unstable, please report problems on the GitHub page (currently not working)
+  # Which type of custom db should be used: [SQLITE, MySQL, Postgresql, MongoDB, MariaDB]
+  custom_type: ""
+  # Here you can input a custom database url to connect to. This will only work when setting predefined to NONE
+  custom_url: ""
+  # Here you have input the custom db password
+  custom_username: ""
+  # Here you have to enter the password of your db session
+  custom_password: ""
+
+```
+
+### `USE_PREDEFINED_DATABASE_SETS`
+> Just selects which of the predefined databases to use. These have been tested well with the bot and will set themself up automatically, currently only SQLite is supported
+
+> [!CAUTION]
+> The custom database function is not implemented yet
+
+### `CUSTOM_TYPE`
+> What type of custom database should be used, choose from SQLite, MySQL, Postgresql, MongoDB or MariaDB
+
+### `CUSTOM_URL`
+> the url of your custom database. Can be a path to a directory or an ip and port for an external database server
+
+### `CUSTOM_USERNAME`
+> If your database does not have users then ignore this. Enter the username of the user you want to access the databse with
+
+## `CUSTOM_PASSWORD`
+> If your database does not have users then ignore this. Enter the password for the user that you defined by name already if there is one set. If the user does not require a password, which is a really bad idea, then you can just leave this empty and the bot will try to connect without a password
 
 ---
 
