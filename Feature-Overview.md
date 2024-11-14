@@ -28,6 +28,9 @@ You will notice that all tickets have a custom status bar that can't be configur
 
 ---
 ### Unban System
+> [!CAUTION]
+> Only works if cedmod compatibility is active
+
 As stated above this support system also has a build in unban system. Users can file an unban request with their steamID and moderators can accept and decline these straight on discord without accessing the server or the cedmod panel. If accepted and if you entered the cedmod info into the `config.yml` the bot will automatically unban the player, making it easier on moderators and user. An answer to an unban request could look like this:
 
 ![image](https://github.com/user-attachments/assets/6b3a71c1-b596-4f45-9492-d4b9b89e9e88)
@@ -71,20 +74,21 @@ Lastely you can revoke the notice of departure ending it early and deleting all 
 
 ![image](https://github.com/user-attachments/assets/c220ddea-1919-4655-83fb-bcf51f6deb7b)
 
-# Coming Soon
-These are features that were not implemented yet
+# Regulars
+> [!CAUTION]
+> Only works if cedmod compatibility is active
 
-[Applications](https://github.com/users/Vxrpenter/projects/5/views/1?pane=issue&itemId=83768793)
----
-Feature for easier recrutement of staff members using a ticket based application system that makes the process easy and responsive
+Make regular players able to automatically sync playtime roles with one press of a button
 
-[Custom Admin Panel](https://github.com/users/Vxrpenter/projects/5/views/1?pane=issue&itemId=83653420)
----
-Admin Panel with cedmod features to control certain actions through discord and clear up more time for important tasks
+![grafik](https://github.com/user-attachments/assets/eb39ac91-8214-4fcf-8273-17aef12dc1ed)
 
-[Regulars](https://github.com/users/Vxrpenter/projects/5/views/1?pane=issue&itemId=83348121)
----
-Make your regular players able to apply for special roles when reaching a certain playtime or fullfilling another criteria that you set up. This feature will take a while because of it's complicated implementation
+## Menu
+There is configuration menu where you can sync, deactivate/reactivate and remove the sybc for playtime roles
 
----
-## If you want to keep up to date with all this content then check out the [Todo List](https://github.com/users/Vxrpenter/projects/5/views/1)
+![grafik](https://github.com/user-attachments/assets/ea845c88-529c-4777-8080-b7fa8c8fdf09)
+
+## Automatic Playtime Updates
+If you have activated the cedmod features then playtime will automatically sync and roles will get automatically apllied to each player that crosses a certain point specified
+
+> [!TIP]
+> If you want to configure regulars, then check out [this](https://github.com/Vxrpenter/SCPToolsBot/wiki/Regulars) article
