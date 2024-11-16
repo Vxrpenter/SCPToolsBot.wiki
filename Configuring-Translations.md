@@ -4,7 +4,7 @@ There are some things you have to keep in mind when changing the translations
 - `SPECIAL TEXT` Everything that is surrounded like this `%object%` mustn't be changed because these are placeholders that stand for values that the bot later replaces with for example, `steamIds`, `usernames` or `dates`
 
 ## ColorCodes
-These are all usable formatting codes and their effect, they can only be used when in the following block (withot the `\`):
+These are all usable formatting codes and their effect, they can only be used when in the following block, except for the filler ones (withot the `\`): 
 
 ```
 \```ansi
