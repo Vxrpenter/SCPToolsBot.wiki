@@ -19,8 +19,13 @@
 
 <h4>Sqlite data.db file not creating</h4>
 
-> This is a strange error that has for our testing primarily appeared on linux machines. Fix this by creating data.db file manually in the `/sqlite/` directory
+> [!TIP]
+> this has been fixed from v.0.3.0 and onwards
 
+> This is a strange error that has in testing primarily appeared on linux machines. Fix this by creating data.db file manually in the `/sqlite/` directory
+
+<h4>Sqlige creating `data.db` somewhere else with weird name</h4>
+> upgrade to version `0.3.0` or higher
 ---
 
 # `HTTP Error codes`
