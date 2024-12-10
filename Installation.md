@@ -23,7 +23,7 @@ $ wget <link to latest version>
 $ java --version
 ```
 
-### Run Bot with Screen
+### Run Bot with GNU Screen
 Screen comes pre-installed with most linux distros but if it isn't then get more info [here](https://www.gnu.org/software/screen/manual/screen.html)
 ```console
 $ screen java -jar <file>
