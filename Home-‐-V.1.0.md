@@ -12,17 +12,17 @@
 | Part | Progress |
 | --- | --- |
 | Java  Bot | `100%` |
-| Kotlin Refactor | `74.56%` |
+| Kotlin Refactor | `87.78%` |
 
 | Feature | Progress |
 | ------| ----- |
 | Configurations and Translations | `100%` |
 | Core functions | `100%` |
 | Statusbot Port | `100%` |
-| Templates | `70%` |
+| Templates | `90%` |
 | Commands | `100%` |
 | Databse | `100%` |
 | Tickets | `100%` |
-| Notice Of Depatures | `1%` |
+| Notice Of Depatures | `100%` |
 | Regulars | `0%` |
 | Rules Parsing | DISCONTINUED |
