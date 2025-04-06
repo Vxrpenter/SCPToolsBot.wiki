@@ -11,7 +11,7 @@
 
 ---
 
-### [Setup](https://github.com/Vxrpenter/SCPToolsBot/wiki/Installation#3-building-from-source--)
+### [Setup](https://github.com/Vxrpenter/SCPToolsBot/wiki/Setup)
 - [Mandatory Settings](https://github.com/Vxrpenter/SCPToolsBot/wiki/Setup#1-mandatory-settings)
 - [Language](https://github.com/Vxrpenter/SCPToolsBot/wiki/Setup#2-language)
 - [Feature Settings](https://github.com/Vxrpenter/SCPToolsBot/wiki/Setup#3-feature-settings)
