@@ -1,5 +1,3 @@
-# Installation
-
 There are 3 ways of installing the bot. After following this installation guide, it would be good if you looked at the [Setup Guide](https://github.com/Vxrpenter/SCPToolsBot/wiki/Setup) that guides you through configuration etc.
 
 ## 1. Installing with Installer <img width="20" height="20" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg"/>
