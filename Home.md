@@ -11,19 +11,10 @@
 - Expanded installtion guide for Windows and Linux
 - Installation errors that can occur
 
-## [Issue Handeling](https://github.com/Vxrpenter/SCPToolsBot/wiki/Issue-Handling)
-- What do certain errors mean
-- How to fix my problem
-- How to report a bug
 
-## [Feature Overview](https://github.com/Vxrpenter/SCPToolsBot/wiki/Feature-Overview)
-- What has this bot to offer
-- How to configure certain features
-- What limits do certain features have
-
-## [Configuration](https://github.com/Vxrpenter/SCPToolsBot/wiki/Configuration)
-- What do the config options do
-- What not to enter
+## [Setup](https://github.com/Vxrpenter/SCPToolsBot/wiki/Setup)
+- Help with first setup
+- Tips and useful information
 
 ## [Right Translation Configuration](https://github.com/Vxrpenter/SCPToolsBot/wiki/Configuring-Translations)
 - What can I delete and what not
