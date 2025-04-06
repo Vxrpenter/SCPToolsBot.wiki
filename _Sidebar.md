@@ -5,6 +5,9 @@
 </div>
 
 ### [Installation](https://github.com/Vxrpenter/SCPToolsBot/wiki/Installation)
+- [Installer](https://github.com/Vxrpenter/SCPToolsBot/wiki/Installation#1-installing-with-installer-)
+- [Release](https://github.com/Vxrpenter/SCPToolsBot/wiki/Installation#2-installing-from-release--)
+- [Source](https://github.com/Vxrpenter/SCPToolsBot/wiki/Installation#3-building-from-source--)
 ---
 
 ### [Handling Issues](https://github.com/Vxrpenter/SCPToolsBot/wiki/Issue-Handling)
