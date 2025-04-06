@@ -1,76 +1,38 @@
-## Windows Installation
+# Installation
 
-1. Download the `.jar` file from the latest **STABLE** release
-2. Install `JDK-23` or higher from [Oracles Offical Website](https://www.oracle.com/java/technologies/downloads/#jdk23-windows) and run through the installer
-> Check if the installation was succesfull by opening the cmd and typing `java --version`
-3. Run the jar using
-```console
-> java -jar <filename>
-```
-4. The process will automatically crash and create two new folders called `configs` and `translations`. Go into the `configs` folder and edit the `config.yml` file
-5. After putting in required info start the bot again and it should be running
+There are 3 ways of installing the bot. After following this installation guide, it would be good if you looked at the [Setup Guide](https://github.com/Vxrpenter/SCPToolsBot/wiki/Setup) that guides you through configuration etc.
 
-## Linux Installation
-For a detailed jdk installation guide on linux distros, please follow this guide here [here](https://docs.oracle.com/en/java/javase/23/install/installation-jdk-linux-platforms.html#GUID-737A84E4-2EFF-4D38-8E60-3E29D1B884B8)
+## 1. Installing with Installer <img width="20" height="20" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg"/>
 
-1. Install latest release
-```console
-$ wget <link to latest version>
+There's an installation script that is updated with every release. Just head to the latest release and download the `installer.sh`. After downloading the installer, give it the right permissions and execute it.
+
+<h4>Giving permissions and executing</h4>
+
+```sh
+chmod +x installer.sh
+
+./installer.sh
 ```
 
-2. Check if jdk is installed
-```console
-$ java --version
+## 2. Installing from Release <img width="20" height="20" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg"/> <img width="20" height="20" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows11/windows11-original.svg"/>
+
+You can always head to the latest release and download the `.jar` that contains the bot. Just make sure you have java 22 or higher installed and you are good to go.
+
+<h4>Command to execute to start the bot</h4>
+
+```sh
+java -jar <file.jar>
 ```
 
-### Run Bot with GNU Screen
-Screen comes pre-installed with most linux distros but if it isn't then get more info [here](https://www.gnu.org/software/screen/manual/screen.html)
-```console
-$ screen java -jar <file>
-```
+## 3. Building from Source <img width="20" height="20" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg"/> <img width="20" height="20" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows11/windows11-original.svg"/>
 
-### Run Bot with Tmux
-Make sure you have tmux installed before running, more info [here](https://github.com/tmux/tmux/wiki/Installing)
-```console
-$ tmux
-```
-then...
-```console
-$ java -jar <file>
-```
+When you want the latest version that is available not even for release you can build from source. This means that you will need to clone the GitHub repository and compile it to a `.jar` file. You can find the build in the `/build/libs/` folder.
 
-## Customizing Startups
+```sh
+git clone https://github.com/Vxrpenter/SCPToolsBot
 
-- Use`-Xmx4G` to limit the memory usage. You can change the number to whatevery you like. Just make sure that you dont give the process more ram than your system offers. You can also use `M` instead of `G` to limit using megabytes instead of gigabytes
-- Use`-Xms4G` to set the minimum memory usage. You can change the number to whatevery you like. You can also use `M` instead of `G` to limit using megabytes instead of gigabytes
+cd SCPToolsBot
 
-## Examples
-
-### Windows
-
-```console
-> java -Xmx4G -jar <file>
-```
-
-> <h4>or...</h4>
-
-```console
-> java -Xms1024M -Xmx6G -jar <file>
-```
-
-### Linux
-
-```console
-$ screen java -Xmx4G -jar <file>
-```
-> <h4>or...</h4>
-
-```console
-$ tmux
-```
-
-then...
-
-```console
-$ java -Xmx4G -jar <file>
+chmod +x gradlew
+./gradlew shadowjar
 ```
