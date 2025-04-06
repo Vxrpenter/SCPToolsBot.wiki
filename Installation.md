@@ -19,7 +19,7 @@ You can always head to the latest release and download the `.jar` that contains 
 <h4>Command to execute to start the bot</h4>
 
 ```sh
-java -jar <file.jar>
+sudo java -jar <file.jar>
 ```
 
 ## 3. Building from Source <img width="20" height="20" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg"/> <img width="20" height="20" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows11/windows11-original.svg"/>
