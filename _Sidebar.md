@@ -8,7 +8,10 @@
 - [Installer](https://github.com/Vxrpenter/SCPToolsBot/wiki/Installation#1-installing-with-installer-)
 - [Release](https://github.com/Vxrpenter/SCPToolsBot/wiki/Installation#2-installing-from-release--)
 - [Source](https://github.com/Vxrpenter/SCPToolsBot/wiki/Installation#3-building-from-source--)
+
 ---
+
+### [Setup](https://github.com/Vxrpenter/SCPToolsBot/wiki/Installation#3-building-from-source--)
 
 ### [Handling Issues](https://github.com/Vxrpenter/SCPToolsBot/wiki/Issue-Handling)
 - [Regular Possible Errors](https://github.com/Vxrpenter/SCPToolsBot/wiki/Issue-Handling#regular-possible-errors)
