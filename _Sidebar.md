@@ -13,6 +13,8 @@
 
 ### [Setup](https://github.com/Vxrpenter/SCPToolsBot/wiki/Installation#3-building-from-source--)
 
+---
+
 ### [Handling Issues](https://github.com/Vxrpenter/SCPToolsBot/wiki/Issue-Handling)
 - [Regular Possible Errors](https://github.com/Vxrpenter/SCPToolsBot/wiki/Issue-Handling#regular-possible-errors)
    - [Is user banned?](https://github.com/Vxrpenter/SCPToolsBot/wiki/Issue-Handling#got-error-couldnt-commence-http-request-to-get-banid-is-the-user-banned)
