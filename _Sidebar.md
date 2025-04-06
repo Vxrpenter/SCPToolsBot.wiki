@@ -5,15 +5,6 @@
 </div>
 
 ### [Installation](https://github.com/Vxrpenter/SCPToolsBot/wiki/Installation)
-- [Windows Installation](https://github.com/Vxrpenter/SCPToolsBot/wiki/Installation#windows-installation)
-- [Linux Installation](https://github.com/Vxrpenter/SCPToolsBot/wiki/Installation#linux-installation)
-   - [Run with screen](https://github.com/Vxrpenter/SCPToolsBot/wiki/Installation#run-bot-with-screen)
-   - [Run with tmux](https://github.com/Vxrpenter/SCPToolsBot/wiki/Installation#run-bot-with-tmux)
-- [Customizing Startups](https://github.com/Vxrpenter/SCPToolsBot/wiki/Installation#customizing-startups)
-- [Examples](https://github.com/Vxrpenter/SCPToolsBot/wiki/Installation#examples)
-   - [Windows](https://github.com/Vxrpenter/SCPToolsBot/wiki/Installation#windows)
-   - [Linux](https://github.com/Vxrpenter/SCPToolsBot/wiki/Installation#linux)
-
 ---
 
 ### [Handling Issues](https://github.com/Vxrpenter/SCPToolsBot/wiki/Issue-Handling)
