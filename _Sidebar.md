@@ -23,6 +23,8 @@
 - [How to alter the translations](https://github.com/Vxrpenter/SCPToolsBot/wiki/Configuring-Translations#how-to-alter-the-translations)
 - [ColorCodes](https://github.com/Vxrpenter/SCPToolsBot/wiki/Configuring-Translations#colorcodes)
 
+---
+
 ### [Regulars](https://github.com/Vxrpenter/SCPToolsBot/wiki/Regulars)
 - [Basic Hierarchy](https://github.com/Vxrpenter/SCPToolsBot/wiki/Regulars#basic-hierarchy)
 - [Manifest.json](https://github.com/Vxrpenter/SCPToolsBot/wiki/Regulars#manifestjson)
