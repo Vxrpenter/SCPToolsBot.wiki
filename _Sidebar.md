@@ -12,6 +12,10 @@
 ---
 
 ### [Setup](https://github.com/Vxrpenter/SCPToolsBot/wiki/Installation#3-building-from-source--)
+- [Mandatory Settings](https://github.com/Vxrpenter/SCPToolsBot/wiki/Setup#1-mandatory-settings)
+- [Language](https://github.com/Vxrpenter/SCPToolsBot/wiki/Setup#2-language)
+- [Feature Settings](https://github.com/Vxrpenter/SCPToolsBot/wiki/Setup#3-feature-settings)
+- [Webserver and CedMod](https://github.com/Vxrpenter/SCPToolsBot/wiki/Setup#4-webserver-and-cedmod)
 
 ---
 
