@@ -11,11 +11,6 @@
 
 ---
 
-### [Update](https://github.com/Vxrpenter/SCPToolsBot/wiki/Update)
-- [to v.1.1.0](https://github.com/Vxrpenter/SCPToolsBot/wiki/Update-to-v.1.1.0)
-
----
-
 ### [Setup](https://github.com/Vxrpenter/SCPToolsBot/wiki/Setup)
 - [Mandatory Settings](https://github.com/Vxrpenter/SCPToolsBot/wiki/Setup#1-mandatory-settings)
 - [Language](https://github.com/Vxrpenter/SCPToolsBot/wiki/Setup#2-language)
@@ -34,3 +29,8 @@
 - [Basic Hierarchy](https://github.com/Vxrpenter/SCPToolsBot/wiki/Regulars#basic-hierarchy)
 - [Manifest.json](https://github.com/Vxrpenter/SCPToolsBot/wiki/Regulars#manifestjson)
 - [Config.json](https://github.com/Vxrpenter/SCPToolsBot/wiki/Regulars#configjson)
+
+---
+
+### [Update](https://github.com/Vxrpenter/SCPToolsBot/wiki/Update)
+- [to v.1.1.0](https://github.com/Vxrpenter/SCPToolsBot/wiki/Update-to-v.1.1.0)
