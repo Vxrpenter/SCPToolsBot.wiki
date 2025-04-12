@@ -11,6 +11,11 @@
 
 ---
 
+### [Update](https://github.com/Vxrpenter/SCPToolsBot/wiki/Update)
+- [to v.1.1.0](https://github.com/Vxrpenter/SCPToolsBot/wiki/Update-to-v.1.1.0)
+
+---
+
 ### [Setup](https://github.com/Vxrpenter/SCPToolsBot/wiki/Setup)
 - [Mandatory Settings](https://github.com/Vxrpenter/SCPToolsBot/wiki/Setup#1-mandatory-settings)
 - [Language](https://github.com/Vxrpenter/SCPToolsBot/wiki/Setup#2-language)
