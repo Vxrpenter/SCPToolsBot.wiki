@@ -9,7 +9,7 @@ There's an installation script that is updated with every release. Just head to 
 ```sh
 chmod +x installer.sh
 
-./installer.sh
+sudo ./installer.sh
 ```
 
 ## 2. Installing from Release <img width="20" height="20" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg"/> <img width="20" height="20" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows11/windows11-original.svg"/>
