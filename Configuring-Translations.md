@@ -29,7 +29,7 @@ These are all usable formatting codes and their effect, they can only be used wh
 | `&filler&` | Fills up a full embed line |
 | `&filler<count>&` | Replace count with a number of characters to be written out |
 
-## Full translation as of `v.0.3.0`
+## Full translation as of `v.1.0.1`
 ```yaml
 # You can use any form of discord formatting in these translations
 #
