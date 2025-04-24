@@ -4,8 +4,6 @@ There are 3 ways of installing the bot. After following this installation guide,
 
 There's an installation script that is updated with every release. Just head to the latest release and download the `installer.sh`. After downloading the installer, give it the right permissions and execute it.
 
-<h4>Giving permissions and executing</h4>
-
 ```sh
 chmod +x installer.sh
 
@@ -16,13 +14,21 @@ sudo ./installer.sh
 
 You can always head to the latest release and download the `.jar` that contains the bot. Just make sure you have java 22 or higher installed and you are good to go.
 
-<h4>Command to execute to start the bot</h4>
-
 ```sh
 sudo java -jar <file.jar>
 ```
 
-## 3. Building from Source <img width="20" height="20" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg"/> <img width="20" height="20" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows11/windows11-original.svg"/>
+## 3. Running with Docker <img width="20" height="20" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg"/> <img width="20" height="20" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows11/windows11-original.svg"/>
+
+Make sure you have docker, as well as docker compose installed on your system. If you want to change the bind location of the configs, go into the `.env` file and change the location to whatever you like. Just make sure to include an absolute path. Also make sure you replace `<tag>` with a version starting from `1.1.0-alpha4` upwards.
+
+```sh
+git clone --depht 1 --branch <tag> https://github.com/Vxrpenter/SCPToolsBot
+
+docker compose up
+```
+
+## 4. Building from Source <img width="20" height="20" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg"/> <img width="20" height="20" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows11/windows11-original.svg"/>
 
 When you want the latest version that is available not even for release you can build from source. This means that you will need to clone the GitHub repository and compile it to a `.jar` file. You can find the build in the `/build/libs/` folder.
 
