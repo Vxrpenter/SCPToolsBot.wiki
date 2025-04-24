@@ -25,7 +25,7 @@ Make sure you have docker, as well as docker compose installed on your system. I
 ```sh
 git clone --depht 1 --branch <tag> https://github.com/Vxrpenter/SCPToolsBot
 
-docker compose up
+sudo docker compose up
 ```
 
 ## 4. Building from Source <img width="20" height="20" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg"/> <img width="20" height="20" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows11/windows11-original.svg"/>
