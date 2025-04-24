@@ -23,7 +23,9 @@ sudo java -jar <file.jar>
 Make sure you have docker, as well as docker compose installed on your system. If you want to change the bind location of the configs, go into the `.env` file and change the location to whatever you like. Just make sure to include an absolute path. Also make sure you replace `<tag>` with a version starting from `1.1.0-alpha4` upwards.
 
 ```sh
-git clone --depht 1 --branch <tag> https://github.com/Vxrpenter/SCPToolsBot
+git clone --depth 1 --branch <tag> https://github.com/Vxrpenter/SCPToolsBot
+
+cd SCPToolsBot
 
 sudo docker compose up
 ```
