@@ -7,6 +7,7 @@
 ### [Installation](https://github.com/Vxrpenter/SCPToolsBot/wiki/Installation)
 - [Installer](https://github.com/Vxrpenter/SCPToolsBot/wiki/Installation#1-installing-with-installer-)
 - [Release](https://github.com/Vxrpenter/SCPToolsBot/wiki/Installation#2-installing-from-release--)
+- [Docker](https://github.com/Vxrpenter/SCPToolsBot/wiki/Installation#3-running-with-docker--)
 - [Source](https://github.com/Vxrpenter/SCPToolsBot/wiki/Installation#3-building-from-source--)
 
 ---
