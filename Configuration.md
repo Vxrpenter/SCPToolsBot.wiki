@@ -12,10 +12,12 @@ This configuration file is used for defining the ticket types, used in the ticke
     "description": "",
     "behavior": {
       "modal": {
+        "id": "",
         "title": "",
         "objects": [
           {
             "type": "",
+            "id": "",
             "title": "",
             "placeholder": "",
             "replacement_placeholder": ""
