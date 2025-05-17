@@ -1,7 +1,3 @@
 <div align="center">
-  <h1>Star Chart</h1>
+  <img src="https://repobeats.axiom.co/api/embed/82101d834cd627138b1d62d9f205c25a6b1746e0.svg"/>
 </div>
-
-[![Stargazers over time](https://starchart.cc/Vxrpenter/SCPToolsBot.svg?variant=adaptive)](https://starchart.cc/Vxrpenter/SCPToolsBot)
-             
-ty for the stars 🥰
