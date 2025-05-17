@@ -56,7 +56,7 @@ cedmod:
 ```
 
 ### Webserver
-The webserver is a special feature that must be active for the `veriy` and `regulars` feature. It handles Discord OAuth requests to link users steam and discord accounts. Follow the instructions in the config to activate it and make sure you configure your firewall correctly to filter requests. 
+The webserver is a special feature that must be active for the `verify` and `regulars` feature. It handles Discord OAuth requests to link users steam and discord accounts. Follow the instructions in the config to activate it and make sure you configure your firewall correctly to filter requests. 
 
 ```yaml
 # ** WARNING ** For this setting to work, you need to activate the webserver.
