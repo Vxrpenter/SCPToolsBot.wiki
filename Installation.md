@@ -20,14 +20,35 @@ sudo java -jar <file.jar>
 
 ## 3. Running with Docker <img width="20" height="20" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg"/> <img width="20" height="20" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows11/windows11-original.svg"/>
 
-Make sure you have docker, as well as docker compose installed on your system. If you want to change the bind location of the configs, go into the `.env` file and change the location to whatever you like. Just make sure to include an absolute path. Also make sure you replace `<tag>` with a version starting from `1.1.0-alpha4` upwards.
+> [!NOTE]
+> The image itself, that it provided on [docker hub](https://hub.docker.com/repository/docker/vxrpenter/scptoolsbot) can run without a compose file, but will not work, due to the missing configuration bind. You have to download the compose config, as well as the `.env` to run the bot.
+
+Make sure you have docker, as well as docker compose installed on your system. If docker is not running, activate it with `sudo systemctl start docker` (linux)
+
+You can just download the `docker-compose.yml` and `.env` file and run docker compose to start up the image.If you want to change the bind location of the configs, go into the `.env` file and change the location to whatever you like.
 
 ```sh
-git clone --depth 1 --branch <tag> https://github.com/Vxrpenter/SCPToolsBot
+mkdir ScpToolsBot
 
-cd SCPToolsBot
+cd ScpToolsBot
+
+curl -L https://raw.githubusercontent.com/Vxrpenter/SCPToolsBot/blob/master/docker-compose.yml
+
+curl -L https://raw.githubusercontent.com/Vxrpenter/SCPToolsBot/blob/master/.env
 
 sudo docker compose up
+```
+
+If you want to build the image yourself you have to clone the repository and change the `docker-compose.yml` to this.
+
+```yml
+services:
+  bot:
+    build: .
+    ports:
+      - "8080:8080"
+    volumes:
+      - ${CONFIG_PATH}/SCPToolsBot/:/bot/SCPToolsBot/
 ```
 
 ## 4. Building from Source <img width="20" height="20" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg"/> <img width="20" height="20" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows11/windows11-original.svg"/>
