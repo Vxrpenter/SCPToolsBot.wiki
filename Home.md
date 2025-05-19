@@ -1,3 +1,6 @@
+> [!CAUTION]
+> This wiki will no longer be maintained and switched over to a GitBook documentation. New documentation repository [available here](https://github.com/Override-Team/docs)
+
 <div align="center">
   <img src="https://github.com/user-attachments/assets/686226b2-a520-47cc-876e-73fd35f50a06" height="240" width="200" alt="ScpToolsBot" title="ScpToolsBot"/>
 
